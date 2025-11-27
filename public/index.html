@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Uniview Cloud Viewer</title>
+  </head>
+  <body>
+    <h1>Uniview Cloud Viewer</h1>
+
+    <div id="status"></div>
+
+    <h2>Channels</h2>
+    <ul id="channel-list"></ul>
+
+    <h2>Live View</h2>
+    <video
+      id="video"
+      controls
+      autoplay
+      muted
+      style="width: 800px; max-width: 100%; background: #000"
+    ></video>
+
+    <!-- hls.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
